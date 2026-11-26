@@ -1,0 +1,18 @@
+{
+  "name": "wanaka-games",
+  "version": "0.1.0",
+  "description": "Create, playtest, and publish games from a conversation. Connect your Wanaka account, check your credit balance, start a game task, inspect its progress, and refine a project you own. Game creation and updates consume existing Wanaka credits within a finite ceiling and automatically publish a playable version after verification. These actions require your approval. Long-running tasks return a task ID; playable links are returned only after publication succeeds.",
+  "author": {
+    "name": "Wanaka Studio",
+    "url": "https://wanaka.app"
+  },
+  "homepage": "https://wanaka.app",
+  "repository": "https://github.com/Wanaka-studio/wanaka-cursor-plugin",
+  "keywords": [
+    "games",
+    "game creation",
+    "mobile games",
+    "prototyping"
+  ],
+  "logo": "assets/icon.png"
+}

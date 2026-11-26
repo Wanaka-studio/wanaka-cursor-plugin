@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wanaka": {
+      "url": "https://api.wanaka.app/mcp"
+    }
+  }
+}
